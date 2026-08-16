@@ -1,0 +1,15 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://0g7guyjkatie"]
+
+[ext_resource type="AudioStream" uid="uid://c3pufja2vmv0f" path="res://audio/Footsteps/dirt_step_1.wav" id="1_1bbd2"]
+[ext_resource type="AudioStream" uid="uid://cxwgony06lpkj" path="res://audio/Footsteps/dirt_step_2.wav" id="2_0xovm"]
+[ext_resource type="AudioStream" uid="uid://dnd8qkvulvckh" path="res://audio/Footsteps/dirt_step_3.wav" id="3_esiaj"]
+[ext_resource type="AudioStream" uid="uid://victllfluiu3" path="res://audio/Footsteps/dirt_step_4.wav" id="4_kh0sa"]
+
+[resource]
+random_pitch = 1.0717734
+random_volume_offset_db = 0.1
+streams_count = 4
+stream_0/stream = ExtResource("1_1bbd2")
+stream_1/stream = ExtResource("2_0xovm")
+stream_2/stream = ExtResource("3_esiaj")
+stream_3/stream = ExtResource("4_kh0sa")
