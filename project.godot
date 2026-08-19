@@ -31,6 +31,10 @@ gdscript/warnings/untyped_declaration=2
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[filesystem]
+
+import/blender/enabled=false
+
 [input]
 
 player_move_forward={

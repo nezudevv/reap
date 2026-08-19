@@ -10,14 +10,16 @@ extends CharacterBody3D
 @export var player_turn_speed := .25
 
 var previous_lean := 0.0
-const JUMP_VELOCITY = 4.5
+const JUMP_VELOCITY = 8.0
 ## Default speed used to blend animations.
 const BLEND_SPEED := 0.2
 
 ## The current state that our player is in.
 var state: BasePlayerState = PlayerState.IDLE
 ## Speed that the player is considered "running".
-var run_speed := 3.5
+var run_speed := 0.7
+## Horizontal velocity locked in at the moment of jumping.
+var locked_velocity := Vector3.ZERO
 
 func _ready() -> void:
 	state.enter(self)
