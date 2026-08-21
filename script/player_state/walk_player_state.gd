@@ -15,11 +15,11 @@ func pre_update(player: Player) -> void:
 		player.change_state_to(PlayerState.JUMP)
 
 func update(player: Player, _delta: float) -> void:
-	var direction := player.get_move_input()
-	player.update_velocity_using_direction(direction)
+	var player_move_input := player.get_move_input()
+	player.update_velocity_using_direction(player_move_input)
 
 	player.move_and_slide()
-	player.turn_to(direction)
+	player.turn_to(player_move_input)
 
 	var walk_speed := lerpf(0.1, 0.35, player.get_current_speed() / player.run_speed)
 	player.animation_tree.set("parameters/walk_speed/scale", walk_speed)

@@ -14,8 +14,3 @@ func update(player: Player, delta: float) -> void:
 	player.velocity.z = player.locked_velocity.z
 	player.velocity += player.get_gravity() * delta
 	player.move_and_slide()
-	# var direction := player.get_move_input()
-	# player.update_velocity_using_direction(direction)
-
-	# player.move_and_slide()
-	# player.turn_to(direction)

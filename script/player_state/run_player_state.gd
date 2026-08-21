@@ -9,6 +9,8 @@ func pre_update(player: Player) -> void:
 
 	if Input.is_action_just_pressed("player_jump"):
 		player.change_state_to(PlayerState.JUMP)
+	elif Input.is_action_just_pressed("roll"):
+		player.change_state_to(PlayerState.ROLL)
 	elif not player.is_on_floor():
 		player.change_state_to(PlayerState.FALL)
 	elif player_move_input.length() == 0.0:

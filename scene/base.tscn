@@ -42,7 +42,8 @@ size = Vector3(10, 0.1, 10)
 material = SubResource("StandardMaterial3D_g5ejs")
 
 [node name="Player" parent="." unique_id=1717489649 instance=ExtResource("1_vanxo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.732191, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03281355, 4.9105644, 24.009138)
+floor_snap_length = 0.0
 
 [node name="test_level" parent="." unique_id=1931476132 instance=ExtResource("2_vanxo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1951904, -2.638793, 3.6909194)

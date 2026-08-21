@@ -5,6 +5,7 @@ extends CharacterBody3D
 @onready var camera: Camera3D = $SpringArm3D/Camera3D
 @onready var animation_player: AnimationPlayer = $mesh/AnimationPlayer
 @onready var animation_tree: AnimationTree = $AnimationTree
+@onready var roll_duration: float = $mesh/AnimationPlayer.get_animation("landing_roll").length
 
 @export var speed := 5.0
 @export var player_turn_speed := .25
@@ -24,10 +25,13 @@ var locked_velocity := Vector3.ZERO
 func _ready() -> void:
 	state.enter(self)
 
-func _process(delta: float) -> void:
-	print(1/delta)
+func _process(_delta: float) -> void:
+	# print(1/delta)
+	pass
 
+## since we reassign state, the first line could be 1 state and the next be another state in the same frame.
 func _physics_process(delta: float) -> void:
+	print(state.get_script().get_global_name())
 	state.pre_update(self)
 	state.update(self, delta)
 
